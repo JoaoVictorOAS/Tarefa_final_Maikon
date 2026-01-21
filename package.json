@@ -1,0 +1,20 @@
+{
+  "name": "tarefa_maikon_final",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoaoVictorOAS/Tarefa_final_Maikon.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JoaoVictorOAS/Tarefa_final_Maikon/issues"
+  },
+  "homepage": "https://github.com/JoaoVictorOAS/Tarefa_final_Maikon#readme"
+}
